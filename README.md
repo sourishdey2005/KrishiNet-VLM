@@ -156,6 +156,13 @@ Identify the plant disease in this image.
 
 KrishiNet-VLM is built on the SmolVLM-500M-Instruct architecture with two components: a vision pathway (SigLIP + projector) and a language pathway (SmolLM2-360M).
 
+
+<p align="center">
+  <img width="2720" height="1530" alt="837740be-cae9-48c5-b0b4-3b755b87ad9b" src="https://github.com/user-attachments/assets/8de2d81c-7050-4108-a3f8-f37e64bb5c9d" />
+ width="900">
+</p>
+
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/e6b76808-43ce-4052-bab1-1b19c4a51a7a" alt="KrishiNet-VLM end-to-end architecture: leaf image to SigLIP vision encoder to Q8_0 vision projector (mmproj) to SmolLM2-360M language decoder to structured Plant/Disease/Symptoms output" width="900">
 </p>
@@ -611,4 +618,4 @@ Recommended: treat any output without a parseable disease name as `unknown` and 
 
 ## 12. License
 
-Apache License 2.0. See the base model's license (`HuggingFaceTB/SmolVLM-500M-Instruct`) for upstream terms.
+Apache License 2.0. See the base model's license (`HuggingFaceTB/SmolVLM-500M-Instruct`) for upstream terms. make it more better more details properly readme give me 
